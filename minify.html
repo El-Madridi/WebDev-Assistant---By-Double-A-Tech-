@@ -1,48 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Minify - Double A Tech</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/favicon.png">
-<link rel="stylesheet" href="css/loader.css">
-<link rel="stylesheet" href="css/rassa.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/fx.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Minify | WebDev Assistant by Double A Tech</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/rassa.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/fx.css">
 </head>
+
 <body>
-<script src="js/loader.js"></script>
-<header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>Double A</b> <i>Tech</i></span></a><nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html" class="active" aria-current="page">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button></header>
-<div class="page">
-<div class="top"><div><h1>Minify <span class="r-badge">HTML · CSS · JS · JSON · SVG</span></h1><p>Paste your code, press Minify, then copy or download it. Everything runs in your browser.</p></div></div>
-<div class="modes tabs-bar" id="tabs"></div>
-<div class="mini-grid">
-<textarea class="r-input code-area" id="raw" aria-label="Raw code" spellcheck="false" wrap="off"></textarea>
-<div class="mini-arrow" aria-hidden="true">&raquo;</div>
-<textarea class="r-input code-area" id="out" aria-label="Minified code" spellcheck="false" wrap="off" readonly></textarea>
-</div>
-<div class="mini-actions">
-<button class="r-btn r-btn-outline" id="reset" type="button">Reset</button>
-<button class="r-btn" id="minify" type="button">Minify &rsaquo;</button>
-<div><button class="r-btn r-btn-outline" id="download" type="button" disabled>Download</button><button class="r-btn r-btn-outline" id="copy" type="button" disabled>Copy</button></div>
-</div>
-<p id="status" role="status"></p>
-</div>
-<footer class="site-footer"><div class="foot-inner">
-<strong>Double A Tech</strong>
-<p>Made by</p>
-<div class="makers">
-<a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman Hamdy</small></a>
-<a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah Mohamed</small></a>
-</div>
-<small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
-</div></footer>
-<script src="js/common.js"></script>
-<script src="js/minifiers.js"></script>
-<script src="js/minify.js"></script>
-<script src="js/fx.js"></script>
+    <script src="js/loader.js"></script>
+    <header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>WebDev</b> <i>Assistant</i><small class="brand-by">By Double A Tech</small></span></a>
+        <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a
+                href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html" class="active"
+                aria-current="page">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a
+                href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button>
+    </header>
+    <div class="page">
+        <div class="top">
+            <div>
+                <h1>Minify <span class="r-badge">HTML · CSS · JS · JSON · SVG</span></h1>
+                <p>Paste your code, press Minify, then copy or download it. Everything runs in your browser.</p>
+            </div>
+        </div>
+        <div class="modes tabs-bar" id="tabs"></div>
+        <div class="mini-grid">
+            <textarea class="r-input code-area" id="raw" aria-label="Raw code" spellcheck="false" wrap="off"></textarea>
+            <div class="mini-arrow" aria-hidden="true">&raquo;</div>
+            <textarea class="r-input code-area" id="out" aria-label="Minified code" spellcheck="false" wrap="off"
+                readonly></textarea>
+        </div>
+        <div class="mini-actions">
+            <button class="r-btn r-btn-outline" id="reset" type="button">Reset</button>
+            <button class="r-btn" id="minify" type="button">Minify &rsaquo;</button>
+            <div><button class="r-btn r-btn-outline" id="download" type="button" disabled>Download</button><button
+                    class="r-btn r-btn-outline" id="copy" type="button" disabled>Copy</button></div>
+        </div>
+        <p id="status" role="status"></p>
+    </div>
+    <footer class="site-footer">
+        <div class="foot-inner">
+            <strong>WebDev Assistant</strong><small class="footer-by">By Double A Tech</small>
+            <p>Made by</p>
+            <div class="makers">
+                <a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman
+                        Hamdy</small></a>
+                <a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah
+                        Mohamed</small></a>
+            </div>
+            <small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
+        </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/minifiers.js"></script>
+    <script src="js/minify.js"></script>
+    <script src="js/fx.js"></script>
 </body>
+
 </html>

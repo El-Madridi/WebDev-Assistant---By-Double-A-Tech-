@@ -1,47 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Components - Double A Tech</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/favicon.png">
-<link rel="stylesheet" href="css/loader.css">
-<link rel="stylesheet" href="css/rassa.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/fx.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Components | WebDev Assistant by Double A Tech</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/rassa.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/fx.css">
 </head>
+
 <body>
-<script src="js/loader.js"></script>
-<header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>Double A</b> <i>Tech</i></span></a><nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="docs.html" class="active" aria-current="page">Components</a><a href="icons.html">Icons</a><a href="minify.html">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button></header>
-<div class="wrap">
-<aside class="side">
-<button class="side-toggle" id="sideToggle" aria-expanded="false" aria-controls="sidePanel">&#9776; Browse components</button>
-<div class="side-panel" id="sidePanel">
-<div class="side-head"><strong>Components</strong><span class="side-total" id="total"></span></div>
-<input class="r-input" id="search" type="search" placeholder="Search components..." aria-label="Search components">
-<nav id="menu" aria-label="Components"></nav>
-</div>
-</aside>
-<main>
-<div class="top"><div><h1 id="name">Components</h1><p id="desc"></p></div>
-<div class="modes" id="modes"><button data-mode="" class="active">All</button><button data-mode="light">Light</button><button data-mode="dark">Dark</button></div></div>
-<div id="variants" class="variants"></div>
-</main></div>
-<footer class="site-footer"><div class="foot-inner">
-<strong>Double A Tech</strong>
-<p>Made by</p>
-<div class="makers">
-<a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman Hamdy</small></a>
-<a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah Mohamed</small></a>
-</div>
-<small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
-</div></footer>
-<script src="js/common.js"></script>
-<script src="js/components.js"></script>
-<script src="js/docs.js"></script>
-<script src="js/fx.js"></script>
+    <script src="js/loader.js"></script>
+    <header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>WebDev</b> <i>Assistant</i><small class="brand-by">By Double A Tech</small></span></a>
+        <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a
+                href="docs.html" class="active" aria-current="page">Components</a><a href="icons.html">Icons</a><a
+                href="minify.html">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a
+                href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button>
+    </header>
+    <div class="wrap">
+        <aside class="side">
+            <button class="side-toggle" id="sideToggle" aria-expanded="false" aria-controls="sidePanel">&#9776; Browse
+                components</button>
+            <div class="side-panel" id="sidePanel">
+                <div class="side-head"><strong>Components</strong><span class="side-total" id="total"></span></div>
+                <input class="r-input" id="search" type="search" placeholder="Search components..."
+                    aria-label="Search components">
+                <nav id="menu" aria-label="Components"></nav>
+            </div>
+        </aside>
+        <main>
+            <div class="top">
+                <div>
+                    <h1 id="name">Components</h1>
+                    <p id="desc"></p>
+                </div>
+                <div class="modes" id="modes"><button data-mode="" class="active">All</button><button
+                        data-mode="light">Light</button><button data-mode="dark">Dark</button></div>
+            </div>
+            <div id="variants" class="variants"></div>
+        </main>
+    </div>
+    <footer class="site-footer">
+        <div class="foot-inner">
+            <strong>WebDev Assistant</strong><small class="footer-by">By Double A Tech</small>
+            <p>Made by</p>
+            <div class="makers">
+                <a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman
+                        Hamdy</small></a>
+                <a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah
+                        Mohamed</small></a>
+            </div>
+            <small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
+        </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/docs.js"></script>
+    <script src="js/fx.js"></script>
 </body>
+
 </html>

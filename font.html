@@ -1,72 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Font - Double A Tech</title>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/favicon.png">
-<link rel="stylesheet" href="css/loader.css">
-<link rel="stylesheet" href="css/rassa.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
-<link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/fx.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Font | WebDev Assistant by Double A Tech</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/rassa.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/fx.css">
 </head>
+
 <body>
-<script src="js/loader.js"></script>
-<header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>Double A</b> <i>Tech</i></span></a><nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html" class="active" aria-current="page">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button></header>
-<div class="page">
-<div class="top"><div><h1>Font</h1><p>Browse <span id="total">all</span> Google Fonts, pick your style and weights, then copy the HTML, CSS or JavaScript.</p></div></div>
+    <script src="js/loader.js"></script>
+    <header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>WebDev</b> <i>Assistant</i><small class="brand-by">By Double A Tech</small></span></a>
+        <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a
+                href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html">Minify</a><a
+                href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html" class="active"
+                aria-current="page">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button>
+    </header>
+    <div class="page">
+        <div class="top">
+            <div>
+                <h1>Font</h1>
+                <p>Browse <span id="total">all</span> Google Fonts, pick your style and weights, then copy the HTML, CSS
+                    or JavaScript.</p>
+            </div>
+        </div>
 
-<div class="font-tools">
-<input class="r-input" id="q" type="search" placeholder="Search fonts: Cairo, mono, arabic, script..." aria-label="Search fonts" autocomplete="off">
-<select class="r-input" id="lang" aria-label="Language"></select>
-<select class="r-input" id="sort" aria-label="Sort fonts"><option value="featured">Featured first</option><option value="name">A to Z</option><option value="new">Recently updated</option><option value="styles">Most styles</option></select>
-</div>
-<div class="font-tools font-tools2">
-<input class="r-input" id="txt" type="text" placeholder="Type your own preview text (leave empty for the default sample)" aria-label="Preview text" autocomplete="off">
-<label class="font-size">Size <input id="size" type="range" min="16" max="80" value="34" aria-label="Preview size"><output id="sizeout">34px</output></label>
-<button class="r-btn r-btn-outline" id="reset" type="button">Reset</button>
-</div>
-<div class="modes tabs-bar" id="cats"></div>
-<p id="count" role="status"></p>
+        <div class="font-tools">
+            <input class="r-input" id="q" type="search" placeholder="Search fonts: Cairo, mono, arabic, script..."
+                aria-label="Search fonts" autocomplete="off">
+            <select class="r-input" id="lang" aria-label="Language"></select>
+            <select class="r-input" id="sort" aria-label="Sort fonts">
+                <option value="featured">Featured first</option>
+                <option value="name">A to Z</option>
+                <option value="new">Recently updated</option>
+                <option value="styles">Most styles</option>
+            </select>
+        </div>
+        <div class="font-tools font-tools2">
+            <input class="r-input" id="txt" type="text"
+                placeholder="Type your own preview text (leave empty for the default sample)" aria-label="Preview text"
+                autocomplete="off">
+            <label class="font-size">Size <input id="size" type="range" min="16" max="80" value="34"
+                    aria-label="Preview size"><output id="sizeout">34px</output></label>
+            <button class="r-btn r-btn-outline" id="reset" type="button">Reset</button>
+        </div>
+        <div class="modes tabs-bar" id="cats"></div>
+        <p id="count" role="status"></p>
 
-<div class="font-grid" id="grid"></div>
-<p class="font-more"><button class="r-btn r-btn-outline" id="more" type="button">Show more fonts</button></p>
-<p class="api-note">Previews load from Google Fonts only for the cards you scroll to, so the page stays fast. Your selection is remembered in this browser.</p>
-</div>
+        <div class="font-grid" id="grid"></div>
+        <p class="font-more"><button class="r-btn r-btn-outline" id="more" type="button">Show more fonts</button></p>
+        <p class="api-note">Previews load from Google Fonts only for the cards you scroll to, so the page stays fast.
+            Your selection is remembered in this browser.</p>
+    </div>
 
-<div class="pickbar" id="pickbar" hidden>
-<strong id="pickn">0 fonts selected</strong>
-<span id="pickmsg" role="status"></span>
-<button class="r-btn" id="open" type="button">Get code</button>
-<button class="r-btn r-btn-outline" id="clear" type="button">Clear</button>
-</div>
+    <div class="pickbar" id="pickbar" hidden>
+        <strong id="pickn">0 fonts selected</strong>
+        <span id="pickmsg" role="status"></span>
+        <button class="r-btn" id="open" type="button">Get code</button>
+        <button class="r-btn r-btn-outline" id="clear" type="button">Clear</button>
+    </div>
 
-<dialog class="r-modal font-dlg" id="dlg" aria-labelledby="dlgTitle">
-<div class="dlg-head"><h2 id="dlgTitle">Your fonts</h2><button class="r-btn r-btn-outline" id="dlgClose" type="button">Close</button></div>
-<div class="dlg-body">
-<div id="rows"></div>
-<div class="pair" id="pair"></div>
-<div class="modes tabs-bar" id="tabs"></div>
-<pre class="font-code" id="src" tabindex="0"></pre>
-<div class="actions"><button class="r-btn" id="copy" type="button">Copy code</button><small id="hint"></small></div>
-</div>
-</dialog>
+    <dialog class="r-modal font-dlg" id="dlg" aria-labelledby="dlgTitle">
+        <div class="dlg-head">
+            <h2 id="dlgTitle">Your fonts</h2><button class="r-btn r-btn-outline" id="dlgClose"
+                type="button">Close</button>
+        </div>
+        <div class="dlg-body">
+            <div id="rows"></div>
+            <div class="pair" id="pair"></div>
+            <div class="modes tabs-bar" id="tabs"></div>
+            <pre class="font-code" id="src" tabindex="0"></pre>
+            <div class="actions"><button class="r-btn" id="copy" type="button">Copy code</button><small
+                    id="hint"></small></div>
+        </div>
+    </dialog>
 
-<footer class="site-footer"><div class="foot-inner">
-<strong>Double A Tech</strong>
-<p>Made by</p>
-<div class="makers">
-<a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman Hamdy</small></a>
-<a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah Mohamed</small></a>
-</div>
-<small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
-</div></footer>
-<script src="js/common.js"></script>
-<script src="js/fonts-data.js"></script>
-<script src="js/font.js"></script>
-<script src="js/fx.js"></script>
+    <footer class="site-footer">
+        <div class="foot-inner">
+            <strong>WebDev Assistant</strong><small class="footer-by">By Double A Tech</small>
+            <p>Made by</p>
+            <div class="makers">
+                <a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman
+                        Hamdy</small></a>
+                <a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah
+                        Mohamed</small></a>
+            </div>
+            <small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
+        </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/fonts-data.js"></script>
+    <script src="js/font.js"></script>
+    <script src="js/fx.js"></script>
 </body>
+
 </html>

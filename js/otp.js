@@ -1,4 +1,3 @@
-// Code page: set up Google Authenticator the first time, then check the 6-digit code
 const pending = Auth.pending();
 const user = pending && Auth.getUser(pending.email);
 if (!user) location.replace("login.html");
