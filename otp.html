@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify - Double A Tech</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="stylesheet" href="css/loader.css">
+<link rel="stylesheet" href="css/rassa.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/fx.css">
+<link rel="stylesheet" href="css/auth.css">
+<link rel="stylesheet" href="css/otp.css">
+</head>
+<body class="otp-page">
+<script src="js/loader.js"></script>
+<header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>Double A</b> <i>Tech</i></span></a><nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button></header>
+
+<main class="otp-stage">
+<div class="orbs" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+<section class="glass" id="card">
+<div class="shine" aria-hidden="true"></div>
+
+<div class="badge" aria-hidden="true">
+<svg class="timer" viewBox="0 0 100 100"><defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a00"/><stop offset=".5" stop-color="#ff2d7a"/><stop offset="1" stop-color="#1e90ff"/></linearGradient></defs><circle class="track" cx="50" cy="50" r="45"/><circle class="time" id="ring" cx="50" cy="50" r="45" pathLength="100"/></svg>
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="shield" d="M12 2.5 4.5 5.5v6c0 4.6 3.2 8.6 7.5 10 4.3-1.4 7.5-5.4 7.5-10v-6z"/><rect class="lock" x="9" y="10.5" width="6" height="5" rx="1"/><path class="lock" d="M10.2 10.5V9a1.8 1.8 0 0 1 3.6 0v1.5"/><path class="check" d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+</div>
+
+<h1 id="title">Two-step verification</h1>
+<p class="sub" id="sub">Open Google Authenticator and enter the 6-digit code for Double A Tech.</p>
+
+<div class="setup" id="setup" hidden>
+<ol class="steps">
+<li><b>1</b><span>Install Google Authenticator on your phone.</span></li>
+<li><b>2</b><span>Tap <em>+</em> then <em>Scan a QR code</em>.</span></li>
+<li><b>3</b><span>Enter the 6-digit code it shows.</span></li>
+</ol>
+<div class="qr-frame"><div id="qr" class="qr"></div><i class="scan"></i></div>
+<p class="key-label">Can't scan? Enter this key in the app:</p>
+<button type="button" class="key" id="key" title="Copy key"><code id="secret"></code><span id="copy-label">Copy</span></button>
+</div>
+
+<form id="otp-form" autocomplete="off">
+<div class="otp" id="otp" role="group" aria-label="6-digit code">
+<label class="cell" style="--i:0"><input inputmode="numeric" autocomplete="one-time-code" maxlength="6" aria-label="Digit 1"><span class="d"></span><span class="ring"></span></label>
+<label class="cell" style="--i:1"><input inputmode="numeric" maxlength="1" aria-label="Digit 2"><span class="d"></span><span class="ring"></span></label>
+<label class="cell" style="--i:2"><input inputmode="numeric" maxlength="1" aria-label="Digit 3"><span class="d"></span><span class="ring"></span></label>
+<span class="dash" aria-hidden="true"></span>
+<label class="cell" style="--i:3"><input inputmode="numeric" maxlength="1" aria-label="Digit 4"><span class="d"></span><span class="ring"></span></label>
+<label class="cell" style="--i:4"><input inputmode="numeric" maxlength="1" aria-label="Digit 5"><span class="d"></span><span class="ring"></span></label>
+<label class="cell" style="--i:5"><input inputmode="numeric" maxlength="1" aria-label="Digit 6"><span class="d"></span><span class="ring"></span></label>
+</div>
+<div class="otp-bar" aria-hidden="true"><i id="bar"></i></div>
+<p class="otp-msg" id="msg" role="status" data-text=""></p>
+<button class="glass-btn" type="submit" id="verify">Verify</button>
+</form>
+
+<p class="otp-foot">New code in <b id="secs">30</b>s · <a href="login.html" id="back">Use another account</a></p>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/auth-config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/otp.js"></script>
+</body>
+</html>

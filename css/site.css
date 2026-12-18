@@ -274,3 +274,11 @@ html[data-bg=network]{--bg-img:url(../images/bg-network.svg)}
 html[data-bg=layout]{--bg-img:url(../images/bg-layout.svg)}
 html[data-bg=code] body::before,html[data-bg=network] body::before,html[data-bg=layout] body::before,html[data-bg=custom] body::before{inset:-12px;animation:none;filter:blur(3px);background:var(--bg-img) center/cover no-repeat}
 html[data-bg=code] body::after,html[data-bg=network] body::after,html[data-bg=layout] body::after,html[data-bg=custom] body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:color-mix(in srgb,var(--bg) 66%,transparent)}
+
+/* Login and Sign up in the home page header (after login: name and Logout) */
+header .nav-auth{opacity:1;padding:.35rem 1rem}
+header .nav-auth+.nav-auth,header .nav-auth~#theme{margin-left:0}
+header a.nav-auth:not(.r-btn-outline),header a.nav-auth:not(.r-btn-outline):hover{color:#fff}
+header .nav-user{margin-left:auto;display:inline-flex;align-items:center;gap:.5rem;font-weight:700}
+header .nav-user b{display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,#ff6a00,#ff2d7a,#1e90ff);color:#fff;font-size:.75rem;box-shadow:0 0 14px #ff6a0055}
+@media(max-width:600px){header .nav-auth{order:4;flex:1 1 40%;margin-left:0;text-align:center;justify-content:center}}
