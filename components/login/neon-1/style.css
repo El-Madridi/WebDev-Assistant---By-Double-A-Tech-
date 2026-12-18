@@ -1,0 +1,9 @@
+.neon-login{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-login *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-login .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-login .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.neon-login .btn:hover{filter:brightness(1.12)}
+.neon-login .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.neon-login .card{max-width:17rem}
+.neon-login h4{margin:0 0 .5rem}
+.neon-login .btn{background:transparent;color:var(--brand);box-shadow:0 0 12px #22d3a688}

@@ -1,0 +1,5 @@
+.aurora-list{--bg:#1a1033;--surface:#2a1c4d;--text:#f5f3ff;--brand:#f472b6;--on:#2b0a1c;--line:#4c3a7a;--radius:18px;--bw:1px;--shadow:0 12px 30px #0006;background:linear-gradient(135deg,#1a1033,#3b1450);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.aurora-list *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.aurora-list .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.aurora-list .item{display:block;width:100%;text-align:left;padding:.6rem .8rem;border:0;border-radius:min(var(--radius),12px);background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.aurora-list .item.active{background:var(--brand);color:var(--on)}

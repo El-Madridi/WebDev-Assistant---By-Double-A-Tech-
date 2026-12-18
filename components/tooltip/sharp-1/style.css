@@ -1,0 +1,8 @@
+.sharp-tooltip{--bg:#fffbeb;--surface:#ffffff;--text:#111111;--brand:#111111;--on:#fff;--line:#111111;--radius:0px;--bw:2px;--shadow:4px 4px 0 #111111;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.sharp-tooltip *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.sharp-tooltip .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.sharp-tooltip .btn:hover{filter:brightness(1.12)}
+.sharp-tooltip{padding-top:3.5rem}
+.sharp-tooltip .tip{position:relative}
+.sharp-tooltip .tip:hover::after,.sharp-tooltip .tip:focus::after{content:attr(data-tip);position:absolute;bottom:130%;left:0;padding:.3rem .7rem;border-radius:min(var(--radius),10px);background:var(--text);color:var(--bg);font-size:.8rem;white-space:nowrap;text-transform:none}
+.sharp-tooltip .btn{text-transform:uppercase;letter-spacing:.06em;box-shadow:3px 3px 0 #f59e0b}

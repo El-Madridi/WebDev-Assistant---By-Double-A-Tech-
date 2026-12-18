@@ -1,0 +1,8 @@
+.soft-select-v2{--bg:#fdf4ff;--surface:#ffffff;--text:#3b2352;--brand:#9333ea;--on:#fff;--line:#f0d9ff;--radius:22px;--bw:1px;--shadow:0 10px 26px #9333ea26;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.soft-select-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.soft-select-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.soft-select-v2 .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.soft-select-v2 .box{border-left:8px solid var(--brand)}
+.soft-select-v2 label{display:block;font-weight:700;color:var(--brand)}
+.soft-select-v2 .field{border-style:dashed}
+.soft-select-v2 .count{display:block;text-align:right}

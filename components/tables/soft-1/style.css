@@ -1,0 +1,6 @@
+.soft-tables{--bg:#fdf4ff;--surface:#ffffff;--text:#3b2352;--brand:#9333ea;--on:#fff;--line:#f0d9ff;--radius:22px;--bw:1px;--shadow:0 10px 26px #9333ea26;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.soft-tables *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.soft-tables .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.soft-tables table{width:100%;border-collapse:separate;border-spacing:0}
+.soft-tables th,.soft-tables td{text-align:left;padding:.5rem;border-bottom:1px solid var(--line)}
+.soft-tables .sort{background:none;border:0;color:var(--brand);font:inherit;font-weight:700;cursor:pointer}

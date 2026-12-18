@@ -1,0 +1,6 @@
+.clean-progress{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--brand:#2563eb;--on:#fff;--line:#e2e8f0;--radius:10px;--bw:1px;--shadow:0 4px 14px #0f172a14;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.clean-progress *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.clean-progress .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.clean-progress .btn:hover{filter:brightness(1.12)}
+.clean-progress .bar{height:1rem;margin-bottom:.8rem;background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);overflow:hidden}
+.clean-progress .bar span{display:block;height:100%;width:40%;background:var(--brand);transition:width .4s}

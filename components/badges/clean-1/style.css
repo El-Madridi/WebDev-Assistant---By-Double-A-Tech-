@@ -1,0 +1,4 @@
+.clean-badges{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--brand:#2563eb;--on:#fff;--line:#e2e8f0;--radius:10px;--bw:1px;--shadow:0 4px 14px #0f172a14;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.clean-badges *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.clean-badges .badge{display:inline-block;padding:.2rem .7rem;margin:.2rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font-size:.8rem;font-weight:700}
+.clean-badges .badge.ghost{background:transparent;color:var(--brand)}

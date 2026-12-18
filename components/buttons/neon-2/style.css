@@ -1,0 +1,9 @@
+.neon-buttons-v2{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-buttons-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-buttons-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.neon-buttons-v2 .btn:hover{filter:brightness(1.12)}
+.neon-buttons-v2 .btn.outline{background:transparent;color:var(--brand)}
+.neon-buttons-v2 .btn{background:transparent;color:var(--brand);box-shadow:0 0 12px #22d3a688}
+.neon-buttons-v2 .btn{border-width:0 0 5px;border-color:#0005;min-width:7rem}
+.neon-buttons-v2 .btn:active{transform:translateY(3px);border-bottom-width:2px}
+.neon-buttons-v2 .btn.outline{border:2px dashed var(--brand)}

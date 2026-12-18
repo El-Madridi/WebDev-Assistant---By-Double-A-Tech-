@@ -1,0 +1,4 @@
+.sharp-footer{--bg:#fffbeb;--surface:#ffffff;--text:#111111;--brand:#111111;--on:#fff;--line:#111111;--radius:0px;--bw:2px;--shadow:4px 4px 0 #111111;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.sharp-footer *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.sharp-footer .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.sharp-footer .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;border-top:4px solid var(--brand)}

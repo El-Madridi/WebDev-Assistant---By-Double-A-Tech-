@@ -1,0 +1,11 @@
+.soft-tooltip-v2{--bg:#fdf4ff;--surface:#ffffff;--text:#3b2352;--brand:#9333ea;--on:#fff;--line:#f0d9ff;--radius:22px;--bw:1px;--shadow:0 10px 26px #9333ea26;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.soft-tooltip-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.soft-tooltip-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.soft-tooltip-v2 .btn:hover{filter:brightness(1.12)}
+.soft-tooltip-v2{padding-top:3.5rem}
+.soft-tooltip-v2 .tip{position:relative}
+.soft-tooltip-v2 .tip:hover::after,.soft-tooltip-v2 .tip:focus::after{content:attr(data-tip);position:absolute;bottom:130%;left:0;padding:.3rem .7rem;border-radius:min(var(--radius),10px);background:var(--text);color:var(--bg);font-size:.8rem;white-space:nowrap;text-transform:none}
+.soft-tooltip-v2 .btn{border-radius:99px}
+.soft-tooltip-v2{text-align:center}
+.soft-tooltip-v2 .tip:hover::after,.soft-tooltip-v2 .tip:focus::after{bottom:auto;top:135%;left:50%;translate:-50% 0;background:var(--brand);color:var(--on)}
+.soft-tooltip-v2 .tip{border-style:dashed}

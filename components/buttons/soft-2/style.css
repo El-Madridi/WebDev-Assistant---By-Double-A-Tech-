@@ -1,0 +1,9 @@
+.soft-buttons-v2{--bg:#fdf4ff;--surface:#ffffff;--text:#3b2352;--brand:#9333ea;--on:#fff;--line:#f0d9ff;--radius:22px;--bw:1px;--shadow:0 10px 26px #9333ea26;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.soft-buttons-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.soft-buttons-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.soft-buttons-v2 .btn:hover{filter:brightness(1.12)}
+.soft-buttons-v2 .btn.outline{background:transparent;color:var(--brand)}
+.soft-buttons-v2 .btn{border-radius:99px}
+.soft-buttons-v2 .btn{border-width:0 0 5px;border-color:#0005;min-width:7rem}
+.soft-buttons-v2 .btn:active{transform:translateY(3px);border-bottom-width:2px}
+.soft-buttons-v2 .btn.outline{border:2px dashed var(--brand)}

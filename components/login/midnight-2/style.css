@@ -1,0 +1,11 @@
+.midnight-login-v2{--bg:#0b1120;--surface:#111c33;--text:#e2e8f0;--brand:#38bdf8;--on:#04121f;--line:#243453;--radius:8px;--bw:1px;--shadow:0 8px 24px #0008;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.midnight-login-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.midnight-login-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.midnight-login-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.midnight-login-v2 .btn:hover{filter:brightness(1.12)}
+.midnight-login-v2 .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.midnight-login-v2 .card{max-width:17rem}
+.midnight-login-v2 h4{margin:0 0 .5rem}
+.midnight-login-v2 .card{margin:auto;padding:0 1rem 1rem;text-align:center;overflow:hidden}
+.midnight-login-v2 h4{max-width:none;margin:0 -1rem 1rem;padding:1.2rem;background:var(--brand);color:var(--on)}
+.midnight-login-v2 .btn{width:100%;margin:.6rem 0 0}

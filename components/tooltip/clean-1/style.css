@@ -1,0 +1,7 @@
+.clean-tooltip{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--brand:#2563eb;--on:#fff;--line:#e2e8f0;--radius:10px;--bw:1px;--shadow:0 4px 14px #0f172a14;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.clean-tooltip *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.clean-tooltip .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.clean-tooltip .btn:hover{filter:brightness(1.12)}
+.clean-tooltip{padding-top:3.5rem}
+.clean-tooltip .tip{position:relative}
+.clean-tooltip .tip:hover::after,.clean-tooltip .tip:focus::after{content:attr(data-tip);position:absolute;bottom:130%;left:0;padding:.3rem .7rem;border-radius:min(var(--radius),10px);background:var(--text);color:var(--bg);font-size:.8rem;white-space:nowrap;text-transform:none}

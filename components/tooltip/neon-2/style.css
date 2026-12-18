@@ -1,0 +1,11 @@
+.neon-tooltip-v2{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-tooltip-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-tooltip-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.neon-tooltip-v2 .btn:hover{filter:brightness(1.12)}
+.neon-tooltip-v2{padding-top:3.5rem}
+.neon-tooltip-v2 .tip{position:relative}
+.neon-tooltip-v2 .tip:hover::after,.neon-tooltip-v2 .tip:focus::after{content:attr(data-tip);position:absolute;bottom:130%;left:0;padding:.3rem .7rem;border-radius:min(var(--radius),10px);background:var(--text);color:var(--bg);font-size:.8rem;white-space:nowrap;text-transform:none}
+.neon-tooltip-v2 .btn{background:transparent;color:var(--brand);box-shadow:0 0 12px #22d3a688}
+.neon-tooltip-v2{text-align:center}
+.neon-tooltip-v2 .tip:hover::after,.neon-tooltip-v2 .tip:focus::after{bottom:auto;top:135%;left:50%;translate:-50% 0;background:var(--brand);color:var(--on)}
+.neon-tooltip-v2 .tip{border-style:dashed}

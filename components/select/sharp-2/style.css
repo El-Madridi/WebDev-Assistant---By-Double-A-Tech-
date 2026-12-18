@@ -1,0 +1,8 @@
+.sharp-select-v2{--bg:#fffbeb;--surface:#ffffff;--text:#111111;--brand:#111111;--on:#fff;--line:#111111;--radius:0px;--bw:2px;--shadow:4px 4px 0 #111111;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.sharp-select-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.sharp-select-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.sharp-select-v2 .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.sharp-select-v2 .box{border-left:8px solid var(--brand)}
+.sharp-select-v2 label{display:block;font-weight:700;color:var(--brand)}
+.sharp-select-v2 .field{border-style:dashed}
+.sharp-select-v2 .count{display:block;text-align:right}

@@ -1,0 +1,10 @@
+.neon-modal-v2{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-modal-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-modal-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-modal-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.neon-modal-v2 .btn:hover{filter:brightness(1.12)}
+.neon-modal-v2 dialog{color:var(--text);max-width:16rem}
+.neon-modal-v2 dialog::backdrop{background:#0009}
+.neon-modal-v2 h4{margin:0}
+.neon-modal-v2 .btn{background:transparent;color:var(--brand);box-shadow:0 0 12px #22d3a688}
+.neon-modal-v2 dialog{width:100%;max-width:100%;margin:auto 0 0;text-align:center;border-width:6px 0 0;border-color:var(--brand);border-radius:var(--radius) var(--radius) 0 0}

@@ -1,0 +1,8 @@
+.neon-select-v2{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-select-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-select-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-select-v2 .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.neon-select-v2 .box{border-left:8px solid var(--brand)}
+.neon-select-v2 label{display:block;font-weight:700;color:var(--brand)}
+.neon-select-v2 .field{border-style:dashed}
+.neon-select-v2 .count{display:block;text-align:right}

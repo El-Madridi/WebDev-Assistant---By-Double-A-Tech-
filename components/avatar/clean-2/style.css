@@ -1,0 +1,8 @@
+.clean-avatar-v2{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--brand:#2563eb;--on:#fff;--line:#e2e8f0;--radius:10px;--bw:1px;--shadow:0 4px 14px #0f172a14;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.clean-avatar-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.clean-avatar-v2 .av{position:relative;display:inline-grid;place-items:center;width:3.4rem;height:3.4rem;margin:.3rem;border-radius:var(--radius);background:var(--brand);color:var(--on);font-weight:700;box-shadow:var(--shadow)}
+.clean-avatar-v2 .av::after{content:"";position:absolute;right:-3px;bottom:-3px;width:.8rem;height:.8rem;border-radius:50%;background:#22c55e;border:2px solid var(--bg)}
+.clean-avatar-v2 .av{margin:0 0 0 -14px;width:4.2rem;height:4.2rem;border:3px solid var(--bg);transition:transform .2s}
+.clean-avatar-v2 .av:first-child{margin-left:0}
+.clean-avatar-v2 .av:hover{transform:translateY(-8px)}
+.clean-avatar-v2 .av::after{display:none}

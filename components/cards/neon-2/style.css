@@ -1,0 +1,12 @@
+.neon-cards-v2{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-cards-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-cards-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-cards-v2 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.neon-cards-v2 h4{margin:0;color:var(--brand)}
+.neon-cards-v2 .box{transition:transform .2s}
+.neon-cards-v2 .box:hover{transform:translateY(-4px)}
+.neon-cards-v2 .grid{grid-template-columns:1fr;counter-reset:n}
+.neon-cards-v2 .box{display:flex;align-items:center;gap:1rem;counter-increment:n}
+.neon-cards-v2 .box::before{content:counter(n);font-size:2.4rem;font-weight:800;color:var(--brand)}
+.neon-cards-v2 .box p{margin:0 0 0 auto}
+.neon-cards-v2 .box:hover{transform:translateX(6px)}

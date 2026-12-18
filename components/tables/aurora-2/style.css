@@ -1,0 +1,9 @@
+.aurora-tables-v2{--bg:#1a1033;--surface:#2a1c4d;--text:#f5f3ff;--brand:#f472b6;--on:#2b0a1c;--line:#4c3a7a;--radius:18px;--bw:1px;--shadow:0 12px 30px #0006;background:linear-gradient(135deg,#1a1033,#3b1450);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.aurora-tables-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.aurora-tables-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.aurora-tables-v2 table{width:100%;border-collapse:separate;border-spacing:0}
+.aurora-tables-v2 th,.aurora-tables-v2 td{text-align:left;padding:.5rem;border-bottom:1px solid var(--line)}
+.aurora-tables-v2 .sort{background:none;border:0;color:var(--brand);font:inherit;font-weight:700;cursor:pointer}
+.aurora-tables-v2 table{background:transparent;border:0;box-shadow:none;border-spacing:0 .5rem;padding:0}
+.aurora-tables-v2 tbody td{background:var(--surface);border-block:var(--bw) solid var(--line)}
+.aurora-tables-v2 tbody tr:hover td{background:var(--brand);color:var(--on)}

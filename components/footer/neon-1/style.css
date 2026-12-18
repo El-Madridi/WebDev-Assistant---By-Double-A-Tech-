@@ -1,0 +1,4 @@
+.neon-footer{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-footer *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-footer .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-footer .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;border-top:4px solid var(--brand)}

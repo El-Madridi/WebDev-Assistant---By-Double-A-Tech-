@@ -1,0 +1,6 @@
+.neon-tables{--bg:#09090b;--surface:#111114;--text:#f4f4f5;--brand:#22d3a6;--on:#03130e;--line:#22d3a6;--radius:4px;--bw:1px;--shadow:0 0 14px #22d3a655;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.neon-tables *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.neon-tables .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.neon-tables table{width:100%;border-collapse:separate;border-spacing:0}
+.neon-tables th,.neon-tables td{text-align:left;padding:.5rem;border-bottom:1px solid var(--line)}
+.neon-tables .sort{background:none;border:0;color:var(--brand);font:inherit;font-weight:700;cursor:pointer}

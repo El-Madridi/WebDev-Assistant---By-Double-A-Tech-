@@ -1,0 +1,8 @@
+.aurora-tooltip{--bg:#1a1033;--surface:#2a1c4d;--text:#f5f3ff;--brand:#f472b6;--on:#2b0a1c;--line:#4c3a7a;--radius:18px;--bw:1px;--shadow:0 12px 30px #0006;background:linear-gradient(135deg,#1a1033,#3b1450);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.aurora-tooltip *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.aurora-tooltip .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.aurora-tooltip .btn:hover{filter:brightness(1.12)}
+.aurora-tooltip{padding-top:3.5rem}
+.aurora-tooltip .tip{position:relative}
+.aurora-tooltip .tip:hover::after,.aurora-tooltip .tip:focus::after{content:attr(data-tip);position:absolute;bottom:130%;left:0;padding:.3rem .7rem;border-radius:min(var(--radius),10px);background:var(--text);color:var(--bg);font-size:.8rem;white-space:nowrap;text-transform:none}
+.aurora-tooltip .btn{background:linear-gradient(120deg,#f472b6,#a78bfa)}

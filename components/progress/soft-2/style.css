@@ -1,0 +1,9 @@
+.soft-progress-v2{--bg:#fdf4ff;--surface:#ffffff;--text:#3b2352;--brand:#9333ea;--on:#fff;--line:#f0d9ff;--radius:22px;--bw:1px;--shadow:0 10px 26px #9333ea26;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.soft-progress-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.soft-progress-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.soft-progress-v2 .btn:hover{filter:brightness(1.12)}
+.soft-progress-v2 .bar{height:1rem;margin-bottom:.8rem;background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);overflow:hidden}
+.soft-progress-v2 .bar span{display:block;height:100%;width:40%;background:var(--brand);transition:width .4s}
+.soft-progress-v2 .btn{border-radius:99px}
+.soft-progress-v2 .bar{height:2rem}
+.soft-progress-v2 .bar span{background-image:repeating-linear-gradient(45deg,#fff4 0 10px,transparent 10px 20px);animation:soft-progress-v2-move 1s linear infinite;background-size:28px 28px}@keyframes soft-progress-v2-move{to{background-position:28px 0}}

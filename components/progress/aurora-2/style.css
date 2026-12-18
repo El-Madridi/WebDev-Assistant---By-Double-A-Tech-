@@ -1,0 +1,9 @@
+.aurora-progress-v2{--bg:#1a1033;--surface:#2a1c4d;--text:#f5f3ff;--brand:#f472b6;--on:#2b0a1c;--line:#4c3a7a;--radius:18px;--bw:1px;--shadow:0 12px 30px #0006;background:linear-gradient(135deg,#1a1033,#3b1450);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.aurora-progress-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.aurora-progress-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.aurora-progress-v2 .btn:hover{filter:brightness(1.12)}
+.aurora-progress-v2 .bar{height:1rem;margin-bottom:.8rem;background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);overflow:hidden}
+.aurora-progress-v2 .bar span{display:block;height:100%;width:40%;background:var(--brand);transition:width .4s}
+.aurora-progress-v2 .btn{background:linear-gradient(120deg,#f472b6,#a78bfa)}
+.aurora-progress-v2 .bar{height:2rem}
+.aurora-progress-v2 .bar span{background-image:repeating-linear-gradient(45deg,#fff4 0 10px,transparent 10px 20px);animation:aurora-progress-v2-move 1s linear infinite;background-size:28px 28px}@keyframes aurora-progress-v2-move{to{background-position:28px 0}}

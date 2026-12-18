@@ -1,0 +1,5 @@
+.midnight-list{--bg:#0b1120;--surface:#111c33;--text:#e2e8f0;--brand:#38bdf8;--on:#04121f;--line:#243453;--radius:8px;--bw:1px;--shadow:0 8px 24px #0008;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.midnight-list *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.midnight-list .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.midnight-list .item{display:block;width:100%;text-align:left;padding:.6rem .8rem;border:0;border-radius:min(var(--radius),12px);background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.midnight-list .item.active{background:var(--brand);color:var(--on)}

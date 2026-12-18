@@ -1,0 +1,9 @@
+.clean-forms-v2{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--brand:#2563eb;--on:#fff;--line:#e2e8f0;--radius:10px;--bw:1px;--shadow:0 4px 14px #0f172a14;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.clean-forms-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.clean-forms-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.clean-forms-v2 .btn{padding:.55rem 1.1rem;border:var(--bw) solid var(--brand);border-radius:var(--radius);background:var(--brand);color:var(--on);font:inherit;font-weight:600;cursor:pointer;margin:.2rem}
+.clean-forms-v2 .btn:hover{filter:brightness(1.12)}
+.clean-forms-v2 .field{display:block;width:100%;margin:.3rem 0 .7rem;padding:.55rem;border:var(--bw) solid var(--line);border-radius:min(var(--radius),12px);background:var(--surface);color:var(--text);font:inherit}
+.clean-forms-v2 form{text-align:center;border-top:8px solid var(--brand)}
+.clean-forms-v2 .field{text-align:center;border-width:0 0 3px;border-radius:0;border-color:var(--brand)}
+.clean-forms-v2 .btn{width:100%;margin:0}

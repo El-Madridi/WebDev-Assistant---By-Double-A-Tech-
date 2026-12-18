@@ -1,0 +1,9 @@
+.midnight-accordion-v2{--bg:#0b1120;--surface:#111c33;--text:#e2e8f0;--brand:#38bdf8;--on:#04121f;--line:#243453;--radius:8px;--bw:1px;--shadow:0 8px 24px #0008;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;padding:1.2rem}
+.midnight-accordion-v2 *{box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.midnight-accordion-v2 .box{background:var(--surface);border:var(--bw) solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.midnight-accordion-v2 details{margin-bottom:.6rem}
+.midnight-accordion-v2 summary{cursor:pointer;font-weight:700;color:var(--brand)}
+.midnight-accordion-v2 details{margin:0;border-width:0 0 2px;box-shadow:none;border-radius:0}
+.midnight-accordion-v2 summary{list-style:none;display:flex;justify-content:space-between}
+.midnight-accordion-v2 summary::after{content:'+';font-size:1.4rem}
+.midnight-accordion-v2 details[open] summary::after{content:'\2212'}

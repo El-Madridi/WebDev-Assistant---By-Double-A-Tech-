@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard v12 - Double A Tech</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<link rel="stylesheet" href="css/rassa.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/fx.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="images/logo-mark.jpg" alt=""><span class="name"><b>Double A</b> <i>Tech</i></span></a><nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="dashboard.html" class="active" aria-current="page">Dashboard</a><a href="docs.html">Components</a><a href="icons.html">Icons</a><a href="minify.html">Minify</a><a href="api.html">API</a><a href="regex.html">Regex</a><a href="font.html">Font</a></nav><button class="r-btn r-btn-outline" id="theme">Light / Dark</button></header>
+<div class="page">
+<div class="top"><div><h1>Dashboard <span class="r-badge">v12</span></h1><p>Live numbers from the component library.</p></div><a class="r-btn" href="docs.html">Browse components</a></div>
+<div class="stats" id="stats"></div>
+<div class="panels">
+<section class="panel"><h2>Components by category</h2><div id="chart"></div></section>
+<section class="panel"><h2>Quick links</h2><p><a href="docs.html">Component library</a></p><p><a href="api.html">API Hub</a></p></section>
+</div>
+<section class="panel"><h2>All components</h2>
+<input class="r-input" id="search" type="search" placeholder="Search by name or category" aria-label="Search">
+<div class="scroll"><table class="r-table"><thead><tr><th>Component</th><th>Category</th><th>Styles</th><th>Uses JS</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</div>
+<footer class="site-footer"><div class="foot-inner">
+<strong>Double A Tech</strong>
+<p>Made by</p>
+<div class="makers">
+<a href="https://github.com/El-Madridi" target="_blank" rel="noopener">El-Madridi<small>Abdelrahman Hamdy</small></a>
+<a href="https://github.com/AbdallahElkrsh" target="_blank" rel="noopener">AbdallahElkrsh<small>Abdallah Mohamed</small></a>
+</div>
+<small>Final Project NTI (Web Designer): HTML, CSS and JavaScript</small>
+</div></footer>
+<script src="js/common.js"></script>
+<script src="js/components.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/fx.js"></script>
+</body>
+</html>
